@@ -316,3 +316,4 @@ class Program
         Console.ReadKey();
     }
 }
+// улучшенная валидация
