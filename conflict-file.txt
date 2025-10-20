@@ -1,1 +1,1 @@
-Version from branch 1
+Resolved merged version
